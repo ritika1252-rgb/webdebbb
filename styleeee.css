@@ -1,0 +1,7 @@
+body{
+    background-color: rgb(37, 134, 176);
+}
+.center-img{
+    display: block;
+    margin: auto;
+}

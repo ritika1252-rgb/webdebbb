@@ -1,0 +1,7 @@
+body{
+    background-color: aquamarine;
+}
+.center-img{
+    display:block;
+    margin: 0 auto;
+}

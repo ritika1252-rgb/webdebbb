@@ -1,0 +1,7 @@
+body{
+    background-color: hotpink;
+}
+.center{
+    display:block;
+    margin: 0 auto;
+}
